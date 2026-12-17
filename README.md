@@ -60,9 +60,9 @@ My experience includes developing predictive models, designing optimization and 
 | Programming | Python, MATLAB/Simulink, SQL |
 | Machine Learning | PyTorch, TensorFlow, Scikit-learn, XGBoost, CatBoost |
 | Data Science | Pandas, NumPy, Matplotlib, Plotly |
-| Time-Series Modeling | LSTM, GRU, Feature Engineering, Model Validation |
+| Time-Series Modeling | LSTM, GRU |
 | Process Control | PID, Sliding-Mode Control, LQR/LQG, Adaptive Control, APC |
-| Model Deployment | ONNX, ML.NET Integration, FastAPI, Streamlit |
+| Model Deployment | ONNX, FastAPI, Streamlit |
 | ML Lifecycle & MLOps | MLflow, DVC, DagsHub |
 | Software Development | Git, GitHub Actions, pytest, Ruff, uv, Docker |
 

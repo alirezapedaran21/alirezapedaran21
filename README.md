@@ -65,6 +65,7 @@ My experience includes developing predictive models, designing optimization and 
 | Model Deployment | ONNX, FastAPI, Streamlit |
 | ML Lifecycle & MLOps | MLflow, DVC, DagsHub |
 | Software Development | Git, GitHub Actions, pytest, Ruff, uv, Docker |
+| Industrial Communication & Data Integration | OPC UA/DA, Kepware KEPServerEX, Industrial Data Acquisition, Real-Time Process Data Integration |
 
 ## Education
 
